@@ -21,8 +21,10 @@ otra persona que descargue el repo arranque con todo este camino ya recorrido.
 
 | 23-nov | Mismo método, 10 búsquedas de la semana + 5 del **último mes** | 79 con correo nuevo | 24 (10 tras revisión) | 10 | La semana ya estaba agotada; el último mes trajo vacantes de 2–4 semanas aún abiertas. |
 
-Estado al 23-nov: 48 enviadas, 10 borradores listos, **2 en proceso (entrevistas)**, 1
-rechazada, 2 rebotadas.
+| 2-dic | Mismo método, ~35 búsquedas con **foco en gestión humana** (semana + último mes) | 158 con correo nuevo | 41 (18 tras revisión) | 18 | 9 días sin buscar. 14 de GH, 2 de datos, 2 de riesgo/procesos. 34 de fuera del país. |
+
+Estado al 2-dic: 57 enviadas, 18 borradores listos, **3 en proceso**, 1 rechazada,
+2 rebotadas.
 
 ---
 
@@ -206,6 +208,25 @@ no llegan a la carpeta de Descargas.
   Híbrido"): antes se tomaba "Profesionales apasionados por los dat…" y la vacante salía
   como "no coincide". Ahora se lee primero ese título (`extraer_cargo`), quitando los
   botones de LinkedIn que quedan pegados ("Conectar", "Seguir").
+
+## 2026-12-02 — Ronda enfocada en gestión humana
+
+Pedido: más de 20 borradores, priorizando gestión humana (la línea con más respuestas).
+Resultado: 18 borradores (14 de GH). Lo que se aprendió:
+
+- **La oferta de GH en Bogotá con correo directo es corta.** En 158 publicaciones nuevas
+  salieron ~14 vacantes de GH aplicables; muchas búsquedas de GH devuelven reclutadoras
+  de Perú, Ecuador, México o Venezuela (34 descartadas por país) o vacantes de otros
+  cargos publicadas por psicólogas de selección.
+- **Las consultas ya usadas en semanas anteriores devuelven 0 nuevas** (el extractor ya
+  conoce esos correos). Rindieron: "coordinador de selección Bogotá", "analista de
+  bienestar", "#gestionhumana vacante", "people analytics vacante", "profesional de
+  talento humano Bogotá", todas con el último mes.
+- Las frases largas ("vacante talento humano Bogotá correo") dan "No se han encontrado
+  resultados": mantener consultas de 2–4 palabras.
+- Se revisaron a mano las "no coincide" de Bogotá: una buena de GH ("Analista de Desarrollo
+  y Cultura Organizacional") venía con el cargo en una frase que el filtro no reconoce.
+- Sin cambios de código en esta sesión.
 
 ---
 

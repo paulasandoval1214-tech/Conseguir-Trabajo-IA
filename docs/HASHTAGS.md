@@ -108,48 +108,48 @@ Esta tabla la escribe `hashtags --actualizar-doc`; no la edites a mano. Solo tra
 conteos, no correos ni nombres.
 
 <!-- ranking:inicio -->
-_Actualizado 2026-11-23 con 575 posts extraídos._
+_Actualizado 2026-12-02 con 851 posts extraídos._
 
 | Hashtag | Posts vistos | Con correo | Útiles | datos | gestion_humana | riesgo_operacional | Tasa útil |
 |---|---|---|---|---|---|---|---|
-| #ofertalaboral | 45 | 45 | 18 | 7 | 11 | 0 | 40 % |
-| #talentohumano | 63 | 63 | 18 | 4 | 14 | 0 | 28 % |
-| #powerbi | 31 | 31 | 17 | 14 | 0 | 3 | 55 % |
-| #bogotá | 50 | 50 | 16 | 5 | 10 | 1 | 32 % |
-| #empleobogotá | 45 | 45 | 14 | 4 | 7 | 3 | 31 % |
-| #empleo | 48 | 47 | 12 | 5 | 6 | 1 | 25 % |
-| #oportunidadlaboral | 49 | 49 | 11 | 5 | 6 | 0 | 22 % |
-| #businessintelligence | 14 | 14 | 10 | 10 | 0 | 0 | 71 % |
-| #estamoscontratando | 35 | 35 | 9 | 3 | 6 | 0 | 26 % |
-| #dataanalytics | 12 | 12 | 8 | 8 | 0 | 0 | 67 % |
-| #sql | 12 | 12 | 8 | 8 | 0 | 0 | 67 % |
-| #recursoshumanos | 19 | 19 | 7 | 0 | 7 | 0 | 37 % |
-| #python | 7 | 7 | 6 | 6 | 0 | 0 | 86 % |
-| #analíticadedatos | 5 | 5 | 5 | 5 | 0 | 0 | 100 % |
-| #excelavanzado | 5 | 5 | 4 | 3 | 1 | 0 | 80 % |
-| #selección | 8 | 7 | 4 | 0 | 4 | 0 | 50 % |
-| #analistadedatos | 9 | 9 | 4 | 4 | 0 | 0 | 44 % |
-| #medellín | 11 | 11 | 4 | 1 | 2 | 1 | 36 % |
-| #vacantesbogota | 13 | 13 | 4 | 0 | 4 | 0 | 31 % |
-| #gestiónhumana | 14 | 14 | 4 | 0 | 4 | 0 | 28 % |
-| #empleocolombia | 19 | 19 | 4 | 1 | 2 | 1 | 21 % |
+| #talentohumano | 108 | 107 | 38 | 5 | 33 | 0 | 35 % |
+| #bogotá | 91 | 91 | 26 | 10 | 15 | 1 | 28 % |
+| #empleobogotá | 61 | 61 | 23 | 4 | 16 | 3 | 38 % |
+| #ofertalaboral | 64 | 64 | 23 | 9 | 14 | 0 | 36 % |
+| #empleo | 80 | 79 | 23 | 7 | 15 | 1 | 28 % |
+| #recursoshumanos | 50 | 49 | 22 | 1 | 21 | 0 | 44 % |
+| #oportunidadlaboral | 82 | 82 | 20 | 6 | 14 | 0 | 24 % |
+| #powerbi | 35 | 35 | 19 | 16 | 0 | 3 | 54 % |
+| #businessintelligence | 17 | 17 | 13 | 13 | 0 | 0 | 76 % |
+| #estamoscontratando | 50 | 50 | 13 | 3 | 10 | 0 | 26 % |
+| #gestiónhumana | 26 | 25 | 12 | 0 | 12 | 0 | 46 % |
+| #empleocolombia | 40 | 40 | 10 | 2 | 7 | 1 | 25 % |
+| #dataanalytics | 15 | 15 | 9 | 9 | 0 | 0 | 60 % |
+| #sql | 15 | 15 | 8 | 8 | 0 | 0 | 53 % |
+| #analíticadedatos | 6 | 6 | 6 | 6 | 0 | 0 | 100 % |
+| #python | 8 | 8 | 6 | 6 | 0 | 0 | 75 % |
+| #analistadedatos | 11 | 11 | 6 | 6 | 0 | 0 | 55 % |
+| #trabajosihay | 41 | 41 | 6 | 0 | 5 | 1 | 15 % |
+| #excelavanzado | 6 | 6 | 5 | 4 | 1 | 0 | 83 % |
+| #selección | 9 | 8 | 5 | 0 | 5 | 0 | 56 % |
+| #vacantesbogota | 15 | 15 | 5 | 0 | 5 | 0 | 33 % |
+| #rrhh | 16 | 15 | 5 | 0 | 5 | 0 | 31 % |
+| #seleccióndepersonal | 16 | 16 | 5 | 0 | 5 | 0 | 31 % |
+| #hiring | 21 | 21 | 5 | 0 | 4 | 1 | 24 % |
+| #reclutamiento | 29 | 28 | 5 | 0 | 5 | 0 | 17 % |
+| #vacantes | 31 | 31 | 5 | 1 | 4 | 0 | 16 % |
+| #dataanalyst | 4 | 4 | 4 | 4 | 0 | 0 | 100 % |
+| #psicología | 9 | 9 | 4 | 0 | 4 | 0 | 44 % |
+| #opentowork | 10 | 10 | 4 | 3 | 1 | 0 | 40 % |
+| #medellín | 16 | 16 | 4 | 1 | 2 | 1 | 25 % |
+| #oportunidadeslaborales | 20 | 20 | 4 | 0 | 4 | 0 | 20 % |
+| #vacante | 38 | 38 | 4 | 2 | 2 | 0 | 11 % |
 | #automatización | 3 | 3 | 3 | 1 | 2 | 0 | 100 % |
+| #auxiliardetalentohumano | 3 | 3 | 3 | 0 | 3 | 0 | 100 % |
 | #datascience | 3 | 3 | 3 | 3 | 0 | 0 | 100 % |
-| #hiringnow | 4 | 4 | 3 | 1 | 1 | 1 | 75 % |
-| #oportunidadeslaborales | 9 | 9 | 3 | 0 | 3 | 0 | 33 % |
-| #vacante | 22 | 22 | 3 | 2 | 1 | 0 | 14 % |
-| #trabajosihay | 24 | 24 | 3 | 0 | 2 | 1 | 12 % |
-| #aiengineer | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #analistadebienestar | 2 | 2 | 2 | 0 | 2 | 0 | 100 % |
-| #análisisfinanciero | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #atracción | 2 | 2 | 2 | 0 | 2 | 0 | 100 % |
-| #auxiliardetalentohumano | 2 | 2 | 2 | 0 | 2 | 0 | 100 % |
-| #dataanalyst | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #datalake | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #dentisalud | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #generativeai | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #gobiernodedatos | 2 | 2 | 2 | 1 | 0 | 1 | 100 % |
-| #growthmarketing | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #hagamosequipo | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
-| #iagenerativa | 2 | 2 | 2 | 2 | 0 | 0 | 100 % |
+| #capacitacion | 4 | 4 | 3 | 0 | 3 | 0 | 75 % |
+| #contratacion | 4 | 4 | 3 | 0 | 3 | 0 | 75 % |
+| #hiringnow | 6 | 6 | 3 | 1 | 1 | 1 | 50 % |
+| #excel | 7 | 7 | 3 | 2 | 1 | 0 | 43 % |
+| #analista | 9 | 9 | 3 | 1 | 2 | 0 | 33 % |
 <!-- ranking:fin -->
